@@ -18,7 +18,7 @@
 ```js
 const yo = {
   role: "AI & Data Science Undergraduate",
-  location: "Tu ciudad 🌎",
+  location: "Panamá 🇵🇦 ",
 
   building: [
     "AI & ML Systems",
