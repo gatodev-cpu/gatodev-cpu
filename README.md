@@ -51,7 +51,7 @@ const johan = {
 
 <p align="center">
   <a href="https://www.linkedin.com/in/johan-justavino-6737aa366"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
-  <a href="https://x.com/gatodev12"><img src="https://img.shields.io/badge/X%20(TWITTER)-000000?style=flat-square&logo=x&logoColor=white"/></a>
+  <a href="https://x.com/johanjustavino"><img src="https://img.shields.io/badge/X%20(TWITTER)-000000?style=flat-square&logo=x&logoColor=white"/></a>
   <a href="https://www.instagram.com/johan_l._5wf"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=flat-square&logo=instagram&logoColor=white"/></a>
   <a href="mailto:johanjustavino@proton.me"><img src="https://img.shields.io/badge/PROTON%20MAIL-6D4AFF?style=flat-square&logo=protonmail&logoColor=white"/></a>
 </p>
