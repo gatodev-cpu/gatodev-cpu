@@ -41,7 +41,7 @@ const johan = {
 </td>
 <td width="45%" valign="middle" align="center">
 
-<img src="https://raw.githubusercontent.com/gatodev-cpu/gatodev-cpu/main/assets/about.jpg" alt="about" width="100%"/>
+<img src="https://raw.githubusercontent.com//johan-justavino/main/assets/about.jpg" alt="about" width="100%"/>
 
 </td>
 </tr>
@@ -80,17 +80,17 @@ const johan = {
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/gatodev-cpu/gatodev-cpu/main/profile-summary-card-output/github_dark/0-profile-details.svg" width="100%"/>
+  <img src="https://raw.githubusercontent.com/johan-justavino/johan-justavino/main/profile-summary-card-output/github_dark/0-profile-details.svg" width="100%"/>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/gatodev-cpu/gatodev-cpu/main/profile-summary-card-output/github_dark/1-repos-per-language.svg" width="49%"/>
-  <img src="https://raw.githubusercontent.com/gatodev-cpu/gatodev-cpu/main/profile-summary-card-output/github_dark/3-commits-per-day.svg" width="49%"/>
+  <img src="https://raw.githubusercontent.com/johan-justavino/johan-justavino/main/profile-summary-card-output/github_dark/1-repos-per-language.svg" width="49%"/>
+  <img src="https://raw.githubusercontent.com/johan-justavino/johan-justavino/main/profile-summary-card-output/github_dark/3-commits-per-day.svg" width="49%"/>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/gatodev-cpu/gatodev-cpu/main/profile-summary-card-output/github_dark/4-stats.svg" width="49%"/>
-  <img src="https://raw.githubusercontent.com/gatodev-cpu/gatodev-cpu/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" width="49%"/>
+  <img src="https://raw.githubusercontent.com/johan-justavino/johan-justavino/main/profile-summary-card-output/github_dark/4-stats.svg" width="49%"/>
+  <img src="https://raw.githubusercontent.com/johan-justavino/johan-justavino/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" width="49%"/>
 </p>
 
 ## 🏆 GitHub Trophies
