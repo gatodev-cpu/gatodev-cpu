@@ -41,7 +41,7 @@ const johan = {
 </td>
 <td width="45%" valign="middle" align="center">
 
-<img src="https://raw.githubusercontent.com//johan-justavino/main/assets/about.jpg" alt="about" width="100%"/>
+<img src="https://raw.githubusercontent.com/johan-justavino/main/assets/about.jpg" alt="about" width="100%"/>
 
 </td>
 </tr>
