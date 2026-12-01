@@ -57,11 +57,10 @@ const yo = {
 ## 📬 Connect With Me
 
 <p align="center">
-  <a href="https://linkedin.com/in/USERNAME"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
-  <a href="https://x.com/USERNAME"><img src="https://img.shields.io/badge/X%20(TWITTER)-000000?style=flat-square&logo=x&logoColor=white"/></a>
-  <a href="https://instagram.com/USERNAME"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=flat-square&logo=instagram&logoColor=white"/></a>
-  <a href="https://discord.gg/INVITE"><img src="https://img.shields.io/badge/DISCORD-5865F2?style=flat-square&logo=discord&logoColor=white"/></a>
-  <a href="mailto:tu@email.com"><img src="https://img.shields.io/badge/GMAIL-D14836?style=flat-square&logo=gmail&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/johan-justavino-6737aa366"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
+  <a href="https://x.com/gatodev12"><img src="https://img.shields.io/badge/X%20(TWITTER)-000000?style=flat-square&logo=x&logoColor=white"/></a>
+  <a href="https://www.instagram.com/johan_l._5wf"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=flat-square&logo=instagram&logoColor=white"/></a>
+  <a href="mailto:johanjustavino@proton.me"><img src="https://img.shields.io/badge/GMAIL-D14836?style=flat-square&logo=gmail&logoColor=white"/></a>
 </p>
 
 ## 🛠️ Tech Stack
