@@ -6,7 +6,7 @@
 
 <!-- ===== BANNER ===== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a2a4a,100:0d1117&height=140&section=header&text=TU%20NOMBRE&fontSize=48&fontColor=ffffff&fontAlign=65&fontAlignY=45&desc=Full%20Stack%20Developer%20%7C%20AI%2FML%20Engineer%20%7C%20Open%20Source%20%7C%20Competitive%20Programming&descSize=12&descAlignY=72&descAlign=65" width="100%" alt="banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a2a4a,100:0d1117&height=140&section=header&text=JOHAN%20JUSTAVINO&fontSize=48&fontColor=ffffff&fontAlign=65&fontAlignY=45&desc=Full%20Stack%20Developer%20%7C%20AI%2FML%20Engineer%20%7C%20Open%20Source%20%7C%20Competitive%20Programming&descSize=12&descAlignY=72&descAlign=65" width="100%" alt="banner"/>
 </p>
 
 ## 🎯 About Me
