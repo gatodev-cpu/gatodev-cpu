@@ -1,47 +1,126 @@
-<h1> ¡Hola a todos, < Desarrolladores/ >! <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"> </h1>
-<p align='center'>
+<!-- ============================================================
+  Reemplaza TODO lo que diga USERNAME, TU NOMBRE, etc.
+  Este archivo va en el repo con el mismo nombre que tu usuario
+  (github.com/USERNAME/USERNAME) como README.md
+============================================================= -->
+
+<!-- ===== BANNER ===== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a2a4a,100:0d1117&height=140&section=header&text=TU%20NOMBRE&fontSize=48&fontColor=ffffff&fontAlign=65&fontAlignY=45&desc=Full%20Stack%20Developer%20%7C%20AI%2FML%20Engineer%20%7C%20Open%20Source%20%7C%20Competitive%20Programming&descSize=12&descAlignY=72&descAlign=65" width="100%" alt="banner"/>
 </p>
 
-[![Visitas al perfil](https://visitor-badge.glitch.me/badge?page_id=gatodev-cpu.gatodev-cpu)](https://github.com/gatodev-cpu)
-[![Github](https://img.shields.io/github/followers/gatodev-cpu?label=Seguir&style=social)](https://github.com/gatodev-cpu)
+## 🎯 About Me
 
-<div size='20px'> ¡Hola! Mi nombre es Johan. Gracias por tomarte el tiempo de visitar mi perfil de GitHub :smile: 
-</div>
+<table>
+<tr>
+<td width="55%" valign="top">
 
-<h2> Sobre mí <img src="https://media0.giphy.com/media/KDDpcKigbfFpnejZs6/giphy.gif?cid=ecf05e47oy6f4zjs8g1qoiystc56cu7r9tb8a1fe76e05oty&rid=giphy.gif" width="100px"></h2>
+```js
+const yo = {
+  role: "AI & Data Science Undergraduate",
+  location: "Tu ciudad 🌎",
 
-<img width="55%" align="right" alt="Github" src="https://raw.githubusercontent.com/onimur/.github/master/.resources/git-header.svg" />
+  building: [
+    "AI & ML Systems",
+    "Full Stack Projects"
+  ],
 
-- 🔭 Actualmente estoy trabajando en: Mis estudios y laboratorios de ciberseguridad.
-  
-- 🌱 Actualmente estoy aprendiendo: Ciberseguridad ofensiva, Python y automatización.
-  
-- 👯 Busco colaborar en: Proyectos de código abierto y herramientas de seguridad.
-  
-- 💬 Pregúntame sobre: Python, Linux y bases de redes.
-  
-- ⚡ Dato curioso: Me apasiona el hacking ético y resolver retos técnicos.
+  learning: [
+    "Machine Learning",
+    "Advanced MERN",
+    "DSA",
+    "System Design"
+  ],
 
-<h2> Habilidades <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="32px"> </h2>
-<a href="https://github.com/gatodev-cpu?tab=repositories&q=&type=&language=python&sort="> <img width="32px" src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/python.svg"> </a>
+  tech: {
+    frontend: ["React", "Next.js", "Tailwind"],
+    backend: ["Node.js", "Express"],
+    ai: ["TensorFlow", "Scikit-learn"],
+    database: ["MongoDB", "MySQL"]
+  }
+};
+```
 
+> *"The more varieties of different kinds of notations are still useful — don't only read the people who code like you."*
+> — Donald Knuth
 
-<h2> Conecta conmigo <img src='https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/handshake.gif' width="100px"> </h2>
-<a href='https://www.github.com/gatodev-cpu'> <img width="32px" align='center' src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/github.svg"></a> 
-  
-<br>
-<br>
- <br>
-  
-[![Gráfico de actividad de Johan](https://activity-graph.herokuapp.com/graph?username=gatodev-cpu&theme=tokyonight)](https://git.io/praveenscience)
+</td>
+<td width="45%" valign="middle" align="center">
 
-| ![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=gatodev-cpu&show_icons=true&theme=tokyonight) | ![Racha de GitHub](https://github-readme-streak-stats.herokuapp.com/?user=gatodev-cpu&theme=tokyonight) |
-| --- | --- |
-| ![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=gatodev-cpu&theme=tokyonight) | ![Estrellas de GitHub](https://github-readme-stats.vercel.app/api?username=gatodev-cpu&show_icons=true&locale=es&count_private=true&hide_rank=true&custom_title=Mis%20Estadísticas&disable_animations=true&theme=tokyonight) |
+<!-- Cambia esta imagen por la tuya (ilustración / GIF / foto) -->
+<img src="https://raw.githubusercontent.com/USERNAME/USERNAME/main/assets/about.png" alt="about" width="100%"/>
 
-![Tarjeta de Chistes](https://readme-jokes.vercel.app/api?theme=tokyonight)
+</td>
+</tr>
+</table>
 
-<br>
+## 📬 Connect With Me
 
------
-Adaptado por: [Johan Justavino](https://github.com/gatodev-cpu)
+<p align="center">
+  <a href="https://linkedin.com/in/USERNAME"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
+  <a href="https://x.com/USERNAME"><img src="https://img.shields.io/badge/X%20(TWITTER)-000000?style=flat-square&logo=x&logoColor=white"/></a>
+  <a href="https://instagram.com/USERNAME"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=flat-square&logo=instagram&logoColor=white"/></a>
+  <a href="https://discord.gg/INVITE"><img src="https://img.shields.io/badge/DISCORD-5865F2?style=flat-square&logo=discord&logoColor=white"/></a>
+  <a href="mailto:tu@email.com"><img src="https://img.shields.io/badge/GMAIL-D14836?style=flat-square&logo=gmail&logoColor=white"/></a>
+</p>
+
+## 🛠️ Tech Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=angular,c,cpp,java,py,js,html,css,react,nextjs,nodejs,express,mongodb,mysql,postgres&perline=15" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=firebase,supabase,tailwind,bootstrap,git,github,vscode,figma,postman,npm,vercel,vite,linux,notion,powershell,discord,ps&perline=15" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/REACT%20NATIVE-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/REACT%20ROUTER-CA4245?style=flat-square&logo=reactrouter&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NODEMON-76D04B?style=flat-square&logo=nodemon&logoColor=white"/>
+  <img src="https://img.shields.io/badge/EJS-B4CA65?style=flat-square&logo=ejs&logoColor=black"/>
+  <img src="https://img.shields.io/badge/STREAMLIT-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NUMPY-013243?style=flat-square&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PANDAS-150458?style=flat-square&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MATPLOTLIB-3F8FD2?style=flat-square&logo=plotly&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ADOBE%20PHOTOSHOP-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ADOBE%20LIGHTROOM-31A8FF?style=flat-square&logo=adobelightroom&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GOOGLE%20EARTH%20ENGINE-4285F4?style=flat-square&logo=googleearth&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GOOGLE%20CLOUD-4285F4?style=flat-square&logo=googlecloud&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FRAMER-0055FF?style=flat-square&logo=framer&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CANVA-00C4CC?style=flat-square&logo=canva&logoColor=white"/>
+  <img src="https://img.shields.io/badge/POWER%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
+  <img src="https://img.shields.io/badge/CISCO-1BA0D7?style=flat-square&logo=cisco&logoColor=white"/>
+  <img src="https://img.shields.io/badge/WINDOWS%20TERMINAL-4D4D4D?style=flat-square&logo=windowsterminal&logoColor=white"/>
+  <img src="https://img.shields.io/badge/BASH-121011?style=flat-square&logo=gnubash&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VULTR-007BFC?style=flat-square&logo=vultr&logoColor=white"/>
+  <img src="https://img.shields.io/badge/OPENAPI-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white"/>
+</p>
+
+## 📊 GitHub Analytics
+
+<!-- Estas tarjetas las genera el workflow de abajo (.github/workflows/profile-summary.yml)
+     y quedan en la carpeta profile-summary-card-output/ -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/USERNAME/USERNAME/main/profile-summary-card-output/github_dark/0-profile-details.svg" width="100%"/>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/USERNAME/USERNAME/main/profile-summary-card-output/github_dark/1-repos-per-language.svg" width="49%"/>
+  <img src="https://raw.githubusercontent.com/USERNAME/USERNAME/main/profile-summary-card-output/github_dark/3-commits-per-day.svg" width="49%"/>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/USERNAME/USERNAME/main/profile-summary-card-output/github_dark/4-stats.svg" width="49%"/>
+  <img src="https://raw.githubusercontent.com/USERNAME/USERNAME/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" width="49%"/>
+</p>
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=USERNAME&theme=onedark&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" />
+</p>
+
+---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a2a4a,100:0d1117&height=100&section=footer" width="100%"/>
+</p>
