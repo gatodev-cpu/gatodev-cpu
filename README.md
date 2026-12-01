@@ -48,7 +48,7 @@ const yo = {
 <td width="45%" valign="middle" align="center">
 
 <!-- Cambia esta imagen por la tuya (ilustración / GIF / foto) -->
-<img src="https://raw.githubusercontent.com/USERNAME/USERNAME/main/assets/about.png" alt="about" width="100%"/>
+<img src="https://raw.githubusercontent.com/gatodev-cpu/gatodev-cpu/main/assets/about.png" alt="about" width="100%"/>
 
 </td>
 </tr>
