@@ -100,23 +100,23 @@ const yo = {
 <!-- Estas tarjetas las genera el workflow de abajo (.github/workflows/profile-summary.yml)
      y quedan en la carpeta profile-summary-card-output/ -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/USERNAME/USERNAME/main/profile-summary-card-output/github_dark/0-profile-details.svg" width="100%"/>
+  <img src="https://raw.githubusercontent.com/gatodev-cpu/gatodev-cpu/main/profile-summary-card-output/github_dark/0-profile-details.svg" width="100%"/>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/USERNAME/USERNAME/main/profile-summary-card-output/github_dark/1-repos-per-language.svg" width="49%"/>
-  <img src="https://raw.githubusercontent.com/USERNAME/USERNAME/main/profile-summary-card-output/github_dark/3-commits-per-day.svg" width="49%"/>
+  <img src="https://raw.githubusercontent.com/gatodev-cpu/gatodev-cpu/main/profile-summary-card-output/github_dark/1-repos-per-language.svg" width="49%"/>
+  <img src="https://raw.githubusercontent.com/gatodev-cpu/gatodev-cpu/main/profile-summary-card-output/github_dark/3-commits-per-day.svg" width="49%"/>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/USERNAME/USERNAME/main/profile-summary-card-output/github_dark/4-stats.svg" width="49%"/>
-  <img src="https://raw.githubusercontent.com/USERNAME/USERNAME/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" width="49%"/>
+  <img src="https://raw.githubusercontent.com/gatodev-cpu/gatodev-cpu/main/profile-summary-card-output/github_dark/4-stats.svg" width="49%"/>
+  <img src="https://raw.githubusercontent.com/gatodev-cpu/gatodev-cpu/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" width="49%"/>
 </p>
 
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=USERNAME&theme=onedark&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" />
+  <img src="https://github-profile-trophy.vercel.app/?username=gatodev-cpu&theme=onedark&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" />
 </p>
 
 ---
