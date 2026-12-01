@@ -122,5 +122,5 @@ const yo = {
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a2a4a,100:0d1117&height=100&section=footer" width="100%"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=gatodev-cpu&theme=onedark&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" width="100%"/>
 </p>
