@@ -1,0 +1,21 @@
+# Guárdalo en tu repo como: .github/workflows/profile-summary.yml
+name: GitHub-Profile-Summary-Cards
+
+on:
+  schedule:
+    - cron: "0 0 * * *"   # cada día
+  workflow_dispatch:       # permite ejecutarlo a mano
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    name: Generate cards
+    steps:
+      - uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN }}   # Personal Access Token (scope: repo, read:user)
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          UTC_OFFSET: -5   # Panamá (UTC-5)
